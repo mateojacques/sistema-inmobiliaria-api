@@ -1,0 +1,117 @@
+{
+  "kind": "collectionType",
+  "collectionName": "properties",
+  "info": {
+    "singularName": "property",
+    "pluralName": "properties",
+    "displayName": "Property"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "title": {
+      "type": "string",
+      "required": true
+    },
+    "property_type": {
+      "type": "enumeration",
+      "required": true,
+      "enum": [
+        "casa",
+        "departamento",
+        "casa-quinta",
+        "galpon",
+        "local",
+        "lote",
+        "fraccion"
+      ]
+    },
+    "operation_type": {
+      "type": "enumeration",
+      "required": true,
+      "enum": [
+        "venta",
+        "alquiler"
+      ]
+    },
+    "documentation_type": {
+      "type": "enumeration",
+      "required": false,
+      "enum": [
+        "escritura",
+        "poder",
+        "boleto",
+        "cesion"
+      ]
+    },
+    "address": {
+      "type": "component",
+      "component": "prop.address",
+      "repeatable": false
+    },
+    "price": {
+      "type": "component",
+      "component": "prop.price",
+      "repeatable": false
+    },
+    "details": {
+      "type": "component",
+      "component": "prop.details",
+      "repeatable": false
+    },
+    "surface": {
+      "type": "component",
+      "component": "prop.surface",
+      "repeatable": false
+    },
+    "video": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "files",
+        "videos"
+      ]
+    },
+    "agency": {
+      "type": "relation",
+      "relation": "oneToOne",
+      "target": "api::agency.agency"
+    },
+    "file_number": {
+      "type": "string",
+      "required": true,
+      "unique": true
+    },
+    "description": {
+      "type": "text"
+    },
+    "owner_user": {
+      "type": "relation",
+      "relation": "oneToOne",
+      "target": "plugin::users-permissions.user"
+    },
+    "room_pictures": {
+      "type": "component",
+      "component": "prop.room-picture",
+      "repeatable": true
+    },
+    "signed": {
+      "type": "boolean",
+      "default": false
+    },
+    "signed_at": {
+      "type": "datetime"
+    },
+    "signed_by": {
+      "type": "relation",
+      "relation": "oneToOne",
+      "target": "plugin::users-permissions.user"
+    },
+    "archived": {
+      "type": "boolean",
+      "default": false
+    }
+  }
+}

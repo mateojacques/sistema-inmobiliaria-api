@@ -1,0 +1,41 @@
+{
+  "collectionName": "components_prop_addresses",
+  "info": {
+    "displayName": "address"
+  },
+  "options": {},
+  "attributes": {
+    "province": {
+      "type": "string"
+    },
+    "city": {
+      "type": "string"
+    },
+    "street_name": {
+      "type": "string"
+    },
+    "number": {
+      "type": "integer",
+      "required": false
+    },
+    "coordinates": {
+      "type": "string"
+    },
+    "neighborhood": {
+      "type": "string"
+    },
+    "county": {
+      "type": "string"
+    },
+    "intersection_1": {
+      "type": "string"
+    },
+    "intersection_2": {
+      "type": "string"
+    },
+    "floor": {
+      "type": "integer"
+    }
+  },
+  "config": {}
+}

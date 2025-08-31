@@ -1,0 +1,115 @@
+{
+  "collectionName": "components_prop_surfaces",
+  "info": {
+    "displayName": "surface"
+  },
+  "options": {},
+  "attributes": {
+    "total": {
+      "type": "component",
+      "component": "prop.measurement",
+      "repeatable": false
+    },
+    "covered": {
+      "type": "component",
+      "component": "prop.measurement",
+      "repeatable": false
+    },
+    "uncovered": {
+      "type": "component",
+      "component": "prop.measurement",
+      "repeatable": false
+    },
+    "living": {
+      "type": "component",
+      "component": "prop.measurement",
+      "repeatable": false
+    },
+    "kitchen": {
+      "type": "component",
+      "component": "prop.measurement",
+      "repeatable": false
+    },
+    "bathroom": {
+      "type": "component",
+      "component": "prop.measurement",
+      "repeatable": false
+    },
+    "bedroom": {
+      "type": "component",
+      "component": "prop.measurement",
+      "repeatable": false
+    },
+    "balcony": {
+      "type": "component",
+      "component": "prop.measurement",
+      "repeatable": false
+    },
+    "kitchen_dining_room": {
+      "type": "component",
+      "component": "prop.measurement",
+      "repeatable": false
+    },
+    "living_dining_room": {
+      "type": "component",
+      "component": "prop.measurement",
+      "repeatable": false
+    },
+    "dining_room": {
+      "type": "component",
+      "component": "prop.measurement",
+      "repeatable": false
+    },
+    "toilette": {
+      "type": "component",
+      "component": "prop.measurement",
+      "repeatable": false
+    },
+    "restroom": {
+      "type": "component",
+      "component": "prop.measurement",
+      "repeatable": false
+    },
+    "rooftop": {
+      "type": "component",
+      "component": "prop.measurement",
+      "repeatable": false
+    },
+    "laundry": {
+      "type": "component",
+      "component": "prop.measurement",
+      "repeatable": false
+    },
+    "yard": {
+      "type": "component",
+      "component": "prop.measurement",
+      "repeatable": false
+    },
+    "front": {
+      "type": "component",
+      "component": "prop.measurement",
+      "repeatable": false
+    },
+    "background": {
+      "type": "component",
+      "component": "prop.measurement",
+      "repeatable": false
+    },
+    "lateral_1": {
+      "type": "component",
+      "component": "prop.measurement",
+      "repeatable": false
+    },
+    "lateral_2": {
+      "type": "component",
+      "component": "prop.measurement",
+      "repeatable": false
+    },
+    "height": {
+      "type": "component",
+      "component": "prop.measurement",
+      "repeatable": false
+    }
+  },
+  "config": {}
+}

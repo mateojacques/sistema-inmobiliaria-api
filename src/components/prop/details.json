@@ -1,0 +1,113 @@
+{
+  "collectionName": "components_prop_details",
+  "info": {
+    "displayName": "details"
+  },
+  "options": {},
+  "attributes": {
+    "ambients": {
+      "type": "integer"
+    },
+    "location": {
+      "type": "enumeration",
+      "enum": [
+        "frente",
+        "fondo",
+        "null"
+      ]
+    },
+    "bathrooms": {
+      "type": "integer",
+      "min": 0
+    },
+    "garages": {
+      "type": "integer",
+      "min": 0
+    },
+    "bedrooms": {
+      "type": "integer",
+      "min": 0
+    },
+    "kitchen": {
+      "type": "integer",
+      "min": 0
+    },
+    "dining_room": {
+      "type": "integer",
+      "min": 0
+    },
+    "kitchen_dining_room": {
+      "type": "integer",
+      "min": 0
+    },
+    "living": {
+      "type": "integer",
+      "min": 0
+    },
+    "living_dining_room": {
+      "type": "integer",
+      "min": 0
+    },
+    "restroom": {
+      "type": "integer",
+      "min": 0
+    },
+    "toilette": {
+      "type": "integer",
+      "min": 0
+    },
+    "laundry": {
+      "type": "integer",
+      "min": 0
+    },
+    "yard": {
+      "type": "integer",
+      "min": 0
+    },
+    "rooftop": {
+      "type": "integer",
+      "min": 0
+    },
+    "balcony": {
+      "type": "integer",
+      "min": 0
+    },
+    "observations": {
+      "type": "text",
+      "maxLength": 500
+    },
+    "pet_friendly": {
+      "type": "enumeration",
+      "default": "null",
+      "enum": [
+        "si",
+        "no",
+        "null"
+      ]
+    },
+    "private_neighborhood": {
+      "type": "enumeration",
+      "enum": [
+        "si",
+        "no",
+        "null"
+      ]
+    },
+    "visibility": {
+      "type": "enumeration",
+      "enum": [
+        "calle",
+        "interno",
+        "null"
+      ]
+    },
+    "storefront": {
+      "type": "enumeration",
+      "enum": [
+        "si",
+        "no"
+      ]
+    }
+  },
+  "config": {}
+}

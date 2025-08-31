@@ -1,0 +1,26 @@
+{
+  "collectionName": "components_prop_room_pictures",
+  "info": {
+    "displayName": "room_picture"
+  },
+  "options": {},
+  "attributes": {
+    "room_index": {
+      "type": "integer"
+    },
+    "image": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images",
+        "files"
+      ]
+    },
+    "room_type": {
+      "type": "string",
+      "required": false,
+      "unique": false
+    }
+  },
+  "config": {}
+}

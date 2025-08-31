@@ -1,0 +1,20 @@
+{
+  "collectionName": "components_prop_measurements",
+  "info": {
+    "displayName": "measurement"
+  },
+  "options": {},
+  "attributes": {
+    "amount": {
+      "type": "decimal"
+    },
+    "unit": {
+      "type": "enumeration",
+      "enum": [
+        "m",
+        "m2"
+      ]
+    }
+  },
+  "config": {}
+}
